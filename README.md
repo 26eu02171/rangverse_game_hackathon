@@ -1,4 +1,6 @@
-🌈 RANGVERSE — 7 Games. 7 Colours. 1 Beautiful Holi Celebration.
+<p align="center">
+  🌈 RANGVERSE — 7 Games. 7 Colours. 1 Beautiful Holi Celebration.
+</p>
 
 **RANGVERSE** is an interactive, Holi-themed educational adventure that combines seven exciting games with cultural storytelling to help players explore the history, traditions and significance of Holi.
 
@@ -214,30 +216,21 @@ https://rangverse-game-hackathon-umber.vercel.app/
 
 ### 1. Festival Village and Level Selection
 
-![Uploading image.png…]()
+<img width="1366" height="641" alt="pic 1" src="https://github.com/user-attachments/assets/862c9d48-f74c-4d4c-a979-95909116e60a" />
+
 
 ### 2. Gameplay — Holi Activities
 
-**Screenshot:**
-
-[PASTE YOUR GAMEPLAY SCREENSHOT HERE]
-
-
+<img width="1366" height="643" alt="pic 2" src="https://github.com/user-attachments/assets/1dff8ed1-9ca6-4e5a-88a6-49b91b2a61a8" />
 
 ### 3. Illustrated Cultural Storybook
 
-**Screenshot:**
-
-[PASTE YOUR STORYBOOK SCREENSHOT HERE]
-
+<img width="1352" height="645" alt="pic 3" src="https://github.com/user-attachments/assets/caa08e08-74f3-44f3-bc83-032c825c0965" />
 
 
 ### 4. Rainbow Restoration and Final Celebration
 
-**Screenshot:**
-
-[PASTE YOUR FINAL CELEBRATION SCREENSHOT HERE]
-
+<img width="1366" height="640" alt="pic 4" src="https://github.com/user-attachments/assets/7ddcaeb3-70d3-4551-9a7f-6435ad6e7321" />
 
 
 ## 8. Credits and References
@@ -252,6 +245,10 @@ https://rangverse-game-hackathon-umber.vercel.app/
 ---
 
 
-**🌈 RANGVERSE**
+<p align="center">
 
-*Seven Colours. One Celebration. Endless Joy.*
+🌈 RANGVERSE
+
+Seven Colours. One Celebration. Endless Joy.
+
+</p>
