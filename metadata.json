@@ -1,0 +1,6 @@
+{
+  "name": "RANGVERSE",
+  "description": "RANGVERSE — 7 Games. 7 Colours. 1 Beautiful Holi Celebration. Play seven interactive Indian Holi festival games to reveal Red, Orange, Yellow, Green, Blue, Indigo, and Violet across a monochrome-to-rainbow 2.5D village.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

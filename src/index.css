@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "Baloo 2", ui-rounded, "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Nunito", "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-ink: #1e1826;
+  --color-ink-muted: #564c64;
+  --color-parchment: #fffaf4;
+  --color-cream: #f5f1ec;
+
+  --color-rv-red: #e53935;
+  --color-rv-orange: #fb8c00;
+  --color-rv-yellow: #f4b400;
+  --color-rv-green: #2e9e5b;
+  --color-rv-blue: #1e88e5;
+  --color-rv-indigo: #3949ab;
+  --color-rv-violet: #8e24aa;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f1f7;
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.storybook-shadow {
+  box-shadow: 0 10px 26px -10px rgba(30, 24, 38, 0.22), 0 3px 0 rgba(30, 24, 38, 0.1);
+}
+
+.storybook-btn {
+  box-shadow: 0 4px 0 rgba(30, 24, 38, 0.26), 0 8px 18px -6px rgba(30, 24, 38, 0.18);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 240ms ease;
+}
+
+.storybook-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 rgba(30, 24, 38, 0.26), 0 12px 22px -8px rgba(30, 24, 38, 0.22);
+}
+
+.storybook-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(30, 24, 38, 0.26), 0 4px 8px -4px rgba(30, 24, 38, 0.16);
+}
+
+.storybook-btn:focus-visible {
+  outline: 3px solid #1e88e5;
+  outline-offset: 2px;
+}
+
+.game-touch-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Smooth colour restoration transitions across the open SVG festival world */
+.colour-morph {
+  transition: fill 950ms cubic-bezier(0.22, 1, 0.36, 1),
+    stroke 950ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 950ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 950ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes colourWaveExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.05);
+    opacity: 0.85;
+  }
+  70% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(3.4);
+    opacity: 0;
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes danceBounce {
+  0%, 100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+
+@keyframes swayRope {
+  0%, 100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes shakeLight {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes driftParticle {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.82;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 26px), -130px, 0) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--sway, 40px), 110vh, 0) rotate(720deg);
+    opacity: 0.92;
+  }
+}
+
+@keyframes gulalBurst {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--bx, 120px)), calc(-50% + var(--by, -80px))) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-wave-expand {
+  animation: colourWaveExpand 1.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop-in {
+  animation: popIn 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.6s ease-in-out infinite;
+}
+
+.animate-dance-bounce {
+  animation: danceBounce 0.58s ease-in-out infinite;
+}
+
+.animate-sway-rope {
+  transform-origin: top center;
+  animation: swayRope 3.2s ease-in-out infinite;
+}
+
+.animate-shake-light {
+  animation: shakeLight 320ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .colour-morph {
+    transition-duration: 180ms;
+  }
+  .animate-float-gentle,
+  .animate-dance-bounce,
+  .animate-sway-rope,
+  .animate-wave-expand {
+    animation: none !important;
+  }
+}
